@@ -1,0 +1,2 @@
+[alias]
+bom = ["cyclonedx", "--format", "json", "--override-filename", "bom"]
